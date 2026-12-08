@@ -1,0 +1,20 @@
+{
+  "name": "mandelshtam",
+  "package": "mandelshtam",
+  "version": "1.0.0",
+  "title": "مكتبة mandelshtam — مكتبة mandelshtam للغة APL للغة APL",
+  "description": "مكتبة mandelshtam للغة APL. كلمات عربية للغة APL تلف حزمة mandelshtam.",
+  "entry": "mandelshtam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mandelshtam"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mandelshtam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mandelshtam"
+}
